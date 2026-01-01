@@ -1,0 +1,9 @@
+def longest_word(sentence):
+    words = sentence.split()  # Split sentence into words
+    longest = words[0]  
+    for word in words:
+        if len(word) > len(longest):  
+            longest = word
+    return longest
+sentence = input("Enter a sentence: ")
+print("Longest word:", longest_word(sentence))
